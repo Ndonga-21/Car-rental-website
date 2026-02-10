@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Renting Website</title>
+    <link rel="stylesheet" href="styles/class.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-container">
+            <img src="thumbnails/rentalLogo.png" alt="Rental Logo">
+        </div>
+
+        <nav class="nav-bar">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li class="dropdown-box">
+                    <a href="#cars">Cars</a>
+                    <ul class="dropdown-box-content">
+                        <li><a href="#Economy-cars">Economy</a></li>
+                        <li><a href="#Luxury-cars">Luxury</a></li>
+                        <li><a href="#SUV-cars">SUVs</a></li>
+                        <li><a href="#Family-cars">Family Cars</a></li>
+                        <li><a href="#Electric-cars">Electric Cars</a></li>
+                    </ul>
+                </li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+            <div class="search-cart-container">
+                <input type="search" class="search-bar" placeholder="Search">
+                <div class="cart-box">
+                    <a href="rentalCheckout.html">
+                        <img src="thumbnails/cart-icon.png" alt="Cart" class="cart-icon">
+                    </a>
+                </div>
+                <a href="login.html" class="login-btn" target="_blank">Sign Up</a>
+            </div>
+            
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>Rent The perfect fit car for your expedition. We have it!!</h1>
+
+        <div class="slider">
+            <div class="slides">
+                <img src="thumbnails/luxury/cx5.jpg" alt="">
+                <img src="thumbnails/family/pacifica.jpg" alt="">
+                <img src="thumbnails/electric/taycan.jpg" alt="">
+                <img src="thumbnails/economy/corolla.jpg" alt="">
+                <img src="thumbnails/economy/swift.jpg" alt="">
+                <img src="thumbnails/luxury/tucson.jpg" alt="">
+                <img src="thumbnails/economy/polo.jpg" alt="">
+                <img src="thumbnails/luxury/forester.jpg" alt="">
+                <img src="thumbnails/family/sharan.jpg" alt="">
+            </div>
+
+            <button class="prev" onclick="
+                prevSlide();
+            ">&#10094</button>
+            <button class="next" onclick="
+                nextSlide();
+                ">&#10095</button>
+        </div>
+
+        <a href="#cars" class="btn">Explore Cars</a>
+    </section>
+
+    <section id="Economy-cars" class="cars">
+        <h2>Economy cars</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="thumbnails/economy/accent.jpg" alt="Car 1">
+                <h3>Accent</h3>
+                <p>$50/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/civic.jpg" alt="Car 2">
+                <h3>Civic</h3>
+                <p>$70/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/corolla.jpg" alt="Car 3">
+                <h3>Corolla</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/fiesta.jpg" alt="Car 3">
+                <h3>Fiesta</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/polo.jpg" alt="Car 3">
+                <h3>Pollo</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/rio.jpg" alt="Car 3">
+                <h3>Rio</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/spark.jpg" alt="Car 3">
+                <h3>Spark</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/swift.jpg" alt="Car 3">
+                <h3>Spark</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/economy/versa.jpg" alt="Car 3">
+                <h3>Versa</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="Luxury-cars" class="cars">
+        <h2>Luxury cars</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="thumbnails/luxury/cherokee.jpg" alt="Car 1">
+                <h3>Cherokee</h3>
+                <p>$50/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/crv.jpg" alt="Car 2">
+                <h3>CRV</h3>
+                <p>$70/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/cx5.jpg" alt="Car 3">
+                <h3>CX5</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/explorer.jpg" alt="Car 3">
+                <h3>Explorer</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/forester.jpg" alt="Car 3">
+                <h3>Forester</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/rav4.jpg" alt="Car 3">
+                <h3>Rav4</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/tahoe.jpg" alt="Car 3">
+                <h3>Tahoe</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/tucson.jpg" alt="Car 3">
+                <h3>Tucson</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/luxury/x-trail.jpg" alt="Car 3">
+                <h3>X-Trail</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="SUV-cars" class="cars">
+        <h2>SUVs</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="thumbnails/car1.jpg" alt="Car 1">
+                <h3>Car Model 1</h3>
+                <p>$50/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/car2.jpg" alt="Car 2">
+                <h3>Car Model 2</h3>
+                <p>$70/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/car2.jpg" alt="Car 3">
+                <h3>Car Model 2</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="Family-cars" class="cars">
+        <h2>Family cars</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="thumbnails/family/biante.jpg" alt="Car 1">
+                <h3>Biante</h3>
+                <p>$50/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/carnival.jpg" alt="Car 2">
+                <h3>Carnival</h3>
+                <p>$70/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/noah.jpg" alt="Car 3">
+                <h3>Noah</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/odyssey.jpg" alt="Car 3">
+                <h3>Odyssey</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/pacifica.jpg" alt="Car 3">
+                <h3>Pacifica</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/serena.jpg" alt="Car 3">
+                <h3>Serena</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/sharan.jpg" alt="Car 3">
+                <h3>Sharan</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/smax.jpg" alt="Car 3">
+                <h3>S-Max</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/family/voxy.jpg" alt="Car 3">
+                <h3>Voxy</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="Electric-cars" class="cars">
+        <h2>Electric cars</h2>
+        <div class="car-grid">
+            <div class="car-card">
+                <img src="thumbnails/electric/i4.jpg" alt="Car 1">
+                <h3>I4</h3>
+                <p>$50/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/electric/taycan.jpg" alt="Car 2">
+                <h3>Taycan</h3>
+                <p>$70/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+            <div class="car-card">
+                <img src="thumbnails/electric/tesla.jpg" alt="Car 3">
+                <h3>Tesla</h3>
+                <p>$90/day</p>
+                <button class="btn">Send to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>We provide the best car rental services with a wide range of vehicles to choose from.</p>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CarRentals. All rights reserved.</p>
+    </footer>
+
+
+    <script src="scripts/class.js"></script>
+</body>
+</html>

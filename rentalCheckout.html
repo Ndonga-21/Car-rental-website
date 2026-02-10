@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rental Checkout</title>
+  <link rel="stylesheet" href="styles/checkout.css">
+</head>
+<body>
+  <!--
+  <div class="header">
+    <div class="left-section">
+       <div>
+        <a href="class.html">
+          <img src="thumbnails/rentalLogo.png" class="rentLogo">
+        </a>
+       </div>
+    </div>
+    
+    <div class="middle-section">
+
+    </div>
+
+    <div class="right-section">
+
+    </div>
+  </div>
+
+  <h1>Checkout selected cars</h1>
+
+  <div>
+    <div class="car-info">
+        <img src="thumbnails/car1.jpg" alt="Car 1"> 
+
+        <h3>Car Model 1</h3>
+
+        <p>$50/day</p>
+
+        <button class="btn">Rent Now</button>
+    </div>
+  </div>
+
+  -->
+
+  <div class="header">  
+    <div class="left-section">  
+       <div>  
+      <a class="back-home" href="class.html">Back to Home Page</a>  
+       </div>  
+    </div>  
+    
+    <div class="middle-section">  
+
+    </div>  
+
+    <div class="right-section">  
+
+    </div>  
+  </div>  
+
+  <h1>Checkout selected cars</h1>  
+
+  <div>  
+    <div class="car-info">  
+        <img src="thumbnails/car1.jpg" alt="Car 1">   
+
+        <h3>Car Model 1</h3>  
+
+        <p>$50/day</p>  
+        
+        <button class="btn" id="rentNowBtn">Rent Now</button>  
+    </div>  
+  </div>  
+  
+  <div id="myModal" class="modal">  
+    <div class="modal-content">  
+      <span class="close">&times;</span>  
+      <h2>Rental Details</h2>  
+      <label for="rentalDate">Date to rent the car:</label>  
+      <input type="date" id="rentalDate"><br><br>  
+      <label for="rentalTime">From what time:</label>  
+      <input type="time" id="rentalTime"><br><br>  
+      <label for="rentalDays">For how many days:</label>  
+      <input type="number" id="rentalDays" min="1"><br><br> 
+      
+      <p id="returnDateDisplay">Return Date: </p> <p id="returnTimeDisplay">Return time: </p>
+      
+      <button id="submitRental">Submit</button>  
+    </div>  
+  </div> 
+
+
+  <script type="module" src="scripts/checkout.js"></script>
+  
+</body>
+</html>
