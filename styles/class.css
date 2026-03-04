@@ -201,10 +201,20 @@ img.displaySlide{
 }
 
 .hero {
-    background: linear-gradient(to right, #000000, #434343);
+  /*  background-image: url("/thumbnails/car-rental.jpg"); */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 110vh;
     color: #ffffff;
     text-align: center;
     padding: 120px 20px;
+}
+.woza{
+    position: relative;
+    z-index: -1;
+    height: 110vh;
+    width: 100%;
 }
 
 .hero h1 {
